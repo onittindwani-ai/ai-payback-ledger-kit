@@ -1,0 +1,2 @@
+tool,monthly_price,hours_fixing_per_month,hourly_cost,hours_saved_per_month,saved_time_used,other_money_earned,mistakes_cost,fix_done,true_cost,earned_or_saved,net,verdict
+Example AI writing helper,30,5,40,10,yes,0,100,no,230,400,70,KEEP AND DOUBLE DOWN
